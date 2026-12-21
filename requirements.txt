@@ -1,0 +1,7 @@
+streamlit
+numpy
+pandas>=2.2
+scikit-learn
+psycopg2-binary
+nltk
+python-dotenv
